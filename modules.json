@@ -151,7 +151,7 @@
       "id": "tp5jo4",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "height": "200",
         "opacity": "0.5",
         "font-size": "32",
@@ -291,7 +291,7 @@
       "category": "about",
       "id": "t2in01",
       "desing": {
-        "stil": "yan",
+        "stil": "ikon-liste",
         "max": "1240px",
         "yuvarlak": "28px",
         "medyaBasta": false,
@@ -315,7 +315,7 @@
         "video": "",
         "video_mobil": "",
         "poster": "",
-        "img": "t2in01/klinik-bekleme.webp",
+        "img": "klinik-bekleme.webp",
         "alt": "Ailenizin tüm yaşları için",
         "altyazi": "",
         "autoplay": false,
@@ -335,8 +335,46 @@
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
         "kontrolBg": "rgba(0, 0, 0, 0.5)",
         "kontrolText": "#ffffff",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
+        "color": "var(--mx-site-text, #111318)",
+        "fontcolor": "var(--mx-site-text, #1b1b1b)",
+        "title": {
+          "tr": "Mavi Yonca",
+          "en": "Mavi Yonca",
+          "ar": "مافي يونجا"
+        },
+        "name": {
+          "tr": "Ailenizin tüm yaşları için",
+          "en": "For every age in your family",
+          "ar": "لكل أعمار عائلتك"
+        },
+        "description": {
+          "tr": "Mavi Yonca Aile Sağlığı, Gaziantep’te çocuk, aile hekimliği ve kadın sağlığı başta sekiz branşta randevu esaslı hizmet veren kurgusal bir demo merkezdir. Hekimlerimiz uzmanlık unvanlarıyla tanıtılır; odalarımız çocuklu aileler için ferah ve erişilebilir düzenlenmiştir.",
+          "en": "Mavi Yonca Family Health is a fictional demo centre in Gaziantep offering appointment-based care in eight departments led by paediatrics, family medicine and women’s health. Our physicians are introduced with their specialist titles; our rooms are spacious and accessible for families with children.",
+          "ar": "مافي يونجا لصحة الأسرة مركز تجريبي افتراضي في غازي عنتاب يقدّم خدماته بالمواعيد في ثمانية أقسام في مقدمتها طب الأطفال وطب الأسرة وصحة المرأة. نعرّف بأطبائنا مع ألقابهم التخصصية، وغرفنا واسعة ومهيأة للعائلات التي لديها أطفال."
+        },
+        "name2": {
+          "tr": "Çocuk bekleme köşesi",
+          "en": "Children’s waiting corner",
+          "ar": "ركن انتظار الأطفال"
+        },
+        "spot2": {
+          "tr": "Oyuncak ve kitaplı ayrı bekleme alanı.",
+          "en": "A separate waiting area with toys and books.",
+          "ar": "منطقة انتظار منفصلة فيها ألعاب وكتب."
+        },
+        "icon2": "child_care",
+        "name3": {
+          "tr": "Açık bilgilendirme",
+          "en": "Clear information",
+          "ar": "معلومات واضحة"
+        },
+        "spot3": {
+          "tr": "Uygulanacak işlem ve seçenekler muayenede anlaşılır biçimde anlatılır.",
+          "en": "The procedure and the options are explained clearly during the examination.",
+          "ar": "يُشرح الإجراء والخيارات المتاحة بوضوح أثناء الفحص."
+        },
+        "icon3": "fact_check"
       },
       "data": [
         {
@@ -3353,7 +3391,7 @@
       "name": "Değer Brutal — kalın çerçeve, sert gölge, renkli başlık bandı",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -3780,7 +3818,7 @@
       "name": "Sayfa Yan Son — sona yaslı kutulu menü paneli",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "ikon-ustte-yuvarlak",
         "height": "200",
         "opacity": "0.5",
